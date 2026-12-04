@@ -1,50 +1,4 @@
-const projects = [
-  {
-    id: 2,
-    client: "Municipalidad de Cerrillos",
-    title: "PLADECO Cerrillos",
-    year: "2026",
-    link: "https://pladecocerrillos.participayplanifica.cl",
-    description:
-      "Página web para la gestión del Plan de Desarrollo Comunal (PLADECO) de Cerrillos. Permite visualizar objetivos estratégicos y actividades ciudadanas.",
-    image: "/project-1-pladeco-cerrillos.jpg",
-    tags: ["Participación Ciudadana", "Desarrollo Local"],
-  },
-  {
-    id: 3,
-    client: "Municipalidad de Quintero",
-    title: "Plan Regulador Comunal de Quintero",
-    year: "2025",
-    link: "https://prcquintero.participayplanifica.cl",
-    description:
-      "Sitio institucional para la difusión del Plan Regulador Comunal, cartografía interactiva y contenidos del proceso.",
-    image: "/project-2-prc-quintero.jpg",
-    tags: ["Planificación Urbana", "Participación Ciudadana"],
-  },
-  {
-    id: 4,
-    client: "Municipalidad de Peñaflor",
-    title: "PIIMEP Peñaflor",
-    year: "2024",
-    link: "/portafolio/piimeppenaflor",
-    description:
-      "Sitio web para informar sobre el plan de inversiones de infraestructura, movilidad y espacio público.",
-    image: "/project-3-piimep-penaflor.jpg",
-    tags: ["Planificación Urbana", "Participación Ciudadana"],
-  },
-
-    {
-    id: 1,
-    client: "Municipalidad de Pudahuel",
-    title: "PLADECO Pudahuel",
-    year: "2024",
-    link: "https://pladecopudahuel.participayplanifica.cl",
-    description:
-      "Sitio web para informar sobre el Plan de Desarrollo Comunal de Pudahuel.",
-    image: "/project-0-pladeco-pudahuel.jpg",
-    tags: ["Participación Ciudadana", "Desarrollo Local"],
-  },
-];
+import { projects } from "@/constants/projects";
 
 export default function PortafolioPage() {
   return (
@@ -111,18 +65,6 @@ export default function PortafolioPage() {
                 <p className="mt-4 text-sm md:text-base font-light text-[var(--ink-muted)] leading-relaxed">
                   {project.description}
                 </p>
-
-                {/* Tags */}
-                <div className="flex flex-wrap gap-2 mt-5">
-                  {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="text-xs tracking-[0.08em] font-light text-[var(--ink-faint)] border border-[var(--cream-300)] px-3 py-1"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
 
                 {/* Link */}
                 <div className="mt-6">

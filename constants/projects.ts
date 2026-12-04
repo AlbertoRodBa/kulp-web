@@ -8,7 +8,6 @@ export const projects = [
     description:
       "Sitio web para la gestión del Plan de Desarrollo Comunal (PLADECO) de Cerrillos. Permitió la visualización de objetivos estratégicos y actividades ciudadanas.",
     image: "/project-1-pladeco-cerrillos.jpg",
-    tags: ["Participación Ciudadana", "Desarrollo Local"],
   },
   {
     id: 3,
@@ -19,7 +18,6 @@ export const projects = [
     description:
       "Sitio web institucional para la difusión del Plan Regulador Comunal. Incluye resultados del proceso y contenido actualizado.",
     image: "/project-2-prc-quintero.jpg",
-    tags: ["Planificación Urbana", "Participación Ciudadana"],
   },
   {
     id: 4,
@@ -30,7 +28,6 @@ export const projects = [
     description:
       "Sitio web para informar sobre el Plan de Inversiones de Infraestructura, Movilidad y espacio público de Peñaflor. Cuenta con información actualizada y glosario.",
     image: "/project-3-piimep-penaflor.jpg",
-    tags: ["Planificación Urbana", "Participación Ciudadana"],
   },
 
     {
@@ -42,7 +39,6 @@ export const projects = [
     description:
       "Sitio web para informar sobre el Plan de Desarrollo Comunal de Pudahuel, actividades y eventos de participación para los vecinos de la comuna.",
     image: "/project-0-pladeco-pudahuel.jpg",
-    tags: ["Participación Ciudadana", "Desarrollo Local"],
   },
   {
     id: 5,
@@ -53,6 +49,5 @@ export const projects = [
     description:
       "Sitio web para el PLADETUR Yungay, orientado a promover y fortalecer el turismo local mediante la participación de la comunidad.",
     image: "/project--1-pladetur-yungay.jpg",
-    tags: ["Turismo", "Desarrollo Local"],
   },
 ];

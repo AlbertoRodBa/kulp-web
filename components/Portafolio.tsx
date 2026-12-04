@@ -14,7 +14,6 @@ interface Project {
   link: string;
   description: string;
   image: string;
-  tags: string[];
 }
 
 function ProjectCard({ project, isMobile }: { project: Project; isMobile: boolean }) {
@@ -63,17 +62,6 @@ function ProjectCard({ project, isMobile }: { project: Project; isMobile: boolea
         >
           {project.description}
         </p>
-
-        <div className="flex flex-wrap gap-2 mb-5">
-          {project.tags.map((tag) => (
-            <span
-              key={tag}
-              className="text-xs tracking-[0.08em] font-light text-[var(--ink-faint)] border border-[var(--cream-300)] px-2.5 py-1 rounded-full"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
 
         <a
           href={project.link}
