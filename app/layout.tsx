@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://kulp.cl"),
 
-  title: "Kulp | Diseño Web para proyectos y marcas con propósito",
+  title: "Kulp | Diseño Web pensado para tu proyecto o marca",
 
   description:
     "Páginas web para instituciones públicas y privadas. Sitios institucionales, consultoría técnica y branding digital.",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 openGraph: {
   siteName: "Kulp",
-  title: "Kulp | Diseño web para proyectos y marcas con propósito",
+  title: "Kulp | Diseño web pensado para tu proyecto o marca",
   description:
     "Páginas web para instituciones, organizaciones y proyectos. Sitios institucionales, consultoría digital y comunicación web.",
   url: "https://kulp.cl",
