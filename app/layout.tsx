@@ -25,7 +25,7 @@ openGraph: {
 
   images: [
     {
-      url: "/card-share.jpg",
+      url: "/card-share.png",
       width: 1200,
       height: 630,
       alt: "Kulp Diseño Web",
@@ -38,7 +38,7 @@ twitter: {
   title: "Kulp | Diseño web para proyectos con propósito",
   description:
     "Páginas web para instituciones públicas y privadas. Sitios institucionales, consultoría técnica y branding digital.",
-  images: ["/card-share.jpg"],
+  images: ["/card-share.png"],
 },
 
 keywords: [
